@@ -1,0 +1,167 @@
+<svg viewBox="-4 -8 136 150" width="136" height="150" role="img" aria-label="Form Publisher Plus" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="fpp-anim-input-clip">
+      <rect x="24" y="-12" width="80" height="64" />
+    </clipPath>
+    <clipPath id="fpp-anim-output-clip">
+      <rect x="20" y="100" width="88" height="44" />
+    </clipPath>
+    <style><![CDATA[
+      @keyframes fppAnimBotHover {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-2.5px); }
+      }
+      @keyframes fppAnimAntennaRing {
+        0%, 30%, 100% { transform: scale(1); opacity: 0; }
+        42% { transform: scale(1); opacity: 0.55; }
+        78% { transform: scale(1.75); opacity: 0; }
+      }
+      @keyframes fppAnimAntennaBadge {
+        0%, 100% { transform: scale(1); }
+        45% { transform: scale(1.12); }
+      }
+      @keyframes fppAnimBlink {
+        0%, 42%, 49%, 92%, 100% { transform: scaleY(1); }
+        45.5% { transform: scaleY(0.12); }
+      }
+      @keyframes fppAnimInputFeed {
+        0% { transform: translateY(-8px); opacity: 0; }
+        10% { transform: translateY(-5px); opacity: 1; }
+        38% { transform: translateY(7px); opacity: 1; }
+        46% { transform: translateY(10px); opacity: 0; }
+        47%, 100% { transform: translateY(-8px); opacity: 0; }
+      }
+      @keyframes fppAnimOutDoc {
+        0%, 10.5% { transform: translateY(-30px); opacity: 0; }
+        12% { transform: translateY(-18px); opacity: 0.75; }
+        15.5%, 21.5% { transform: translateY(0px); opacity: 1; }
+        24.5% { transform: translateY(6px); opacity: 0; }
+        25%, 100% { transform: translateY(-30px); opacity: 0; }
+      }
+      @keyframes fppAnimOutSheet {
+        0%, 35.5% { transform: translateY(-30px); opacity: 0; }
+        37% { transform: translateY(-18px); opacity: 0.75; }
+        40.5%, 46.5% { transform: translateY(0px); opacity: 1; }
+        49.5% { transform: translateY(6px); opacity: 0; }
+        50%, 100% { transform: translateY(-30px); opacity: 0; }
+      }
+      @keyframes fppAnimOutSlide {
+        0%, 60.5% { transform: translateY(-30px); opacity: 0; }
+        62% { transform: translateY(-18px); opacity: 0.75; }
+        65.5%, 71.5% { transform: translateY(0px); opacity: 1; }
+        74.5% { transform: translateY(6px); opacity: 0; }
+        75%, 100% { transform: translateY(-30px); opacity: 0; }
+      }
+      @keyframes fppAnimOutPdf {
+        0%, 85.5% { transform: translateY(-30px); opacity: 0; }
+        87% { transform: translateY(-18px); opacity: 0.75; }
+        90.5%, 96.5% { transform: translateY(0px); opacity: 1; }
+        99.5% { transform: translateY(6px); opacity: 0; }
+        100% { transform: translateY(-30px); opacity: 0; }
+      }
+      .bot-hover { animation: fppAnimBotHover 2.2s ease-in-out infinite; }
+      .antenna-ring { transform-box: fill-box; transform-origin: center; animation: fppAnimAntennaRing 2.2s ease-out infinite; }
+      .antenna-badge { transform-box: fill-box; transform-origin: center; animation: fppAnimAntennaBadge 2.2s ease-in-out infinite; }
+      .bot-eye { transform-box: fill-box; transform-origin: center; animation: fppAnimBlink 3.4s ease-in-out infinite; }
+      .bot-input { animation: fppAnimInputFeed 2.2s ease-in-out infinite; }
+      .out-doc { opacity: 1; animation: fppAnimOutDoc 8.8s ease-in-out infinite; }
+      .out-sheet { opacity: 0; animation: fppAnimOutSheet 8.8s ease-in-out infinite; }
+      .out-slide { opacity: 0; animation: fppAnimOutSlide 8.8s ease-in-out infinite; }
+      .out-pdf { opacity: 0; animation: fppAnimOutPdf 8.8s ease-in-out infinite; }
+      @media (prefers-reduced-motion: reduce) {
+        .bot-hover, .antenna-ring, .antenna-badge, .bot-eye, .bot-input,
+        .out-doc, .out-sheet, .out-slide, .out-pdf {
+          animation: none !important;
+        }
+      }
+    ]]></style>
+  </defs>
+
+  <g class="bot-hover">
+    <!-- Antenna with plus badge -->
+    <path d="m 100.07273,46.545456 6.98182,-18.618182" stroke="#5746e3" stroke-width="3.5" stroke-linecap="round" fill="none" />
+    <circle cx="109.03199" cy="22.528593" r="6.421494" fill="#0f9d58" class="antenna-ring" />
+    <g class="antenna-badge">
+      <circle cx="109.03199" cy="22.528593" r="6.421494" fill="#0f9d58" />
+      <path d="m 109.03199,18.996772 v 7.063642 m -3.53182,-3.531821 h 7.06364" stroke="#ffffff" stroke-width="1.65554" stroke-linecap="round" fill="none" />
+    </g>
+
+    <!-- Side ears -->
+    <rect x="0" y="62.836365" width="16.290909" height="30.254547" rx="8.1454544" fill="#5746e3" fill-opacity="0.82" />
+    <rect x="111.70909" y="62.836365" width="16.290909" height="30.254547" rx="8.1454544" fill="#5746e3" fill-opacity="0.82" />
+
+    <!-- Body -->
+    <rect x="9.3090906" y="44.218182" width="109.38182" height="65.163635" rx="23.272728" fill="#7372fe" fill-opacity="0.72" />
+
+    <!-- Top (input) slot -->
+    <rect x="24.436363" y="40.727276" width="79.127274" height="12.8" rx="2.3272729" fill="#5746e3" />
+
+    <!-- Input: Form document feeding into top slot -->
+    <g clip-path="url(#fpp-anim-input-clip)">
+      <g class="bot-input">
+        <path d="M 36.072728,4.6545456 A 4.6545456,4.6545456 0 0 1 40.727274,0 H 80.290911 L 91.927275,11.636364 V 50.036365 H 36.072728 Z" fill="#eef0ff" />
+        <path d="m 80.290911,0 v 6.9818184 a 4.6545456,4.6545456 0 0 0 4.654546,4.6545456 h 6.981818 z" fill="#b8c0ff" />
+        <rect x="41.890911" y="16.290909" width="6.9818182" height="6.9818182" rx="1.7454545" fill="#7372fe" />
+        <rect x="52.363636" y="18.036364" width="30.254547" height="3.4909091" rx="1.7454545" fill="#b8c0ff" />
+        <rect x="41.890911" y="27.927273" width="6.9818182" height="6.9818182" rx="1.7454545" fill="#7372fe" />
+        <rect x="52.363636" y="29.672728" width="20.945456" height="3.4909091" rx="1.7454545" fill="#b8c0ff" />
+        <rect x="41.890911" y="39.563637" width="6.9818182" height="6.9818182" rx="1.7454545" fill="#7372fe" />
+        <rect x="52.363636" y="41.309093" width="25.6" height="3.4909091" rx="1.7454545" fill="#b8c0ff" />
+      </g>
+    </g>
+
+    <!-- Straight front lip of the input slot -->
+    <rect x="24.436363" y="50.036366" width="79.127274" height="5.818182" fill="#5746e3" />
+
+    <!-- Face screen -->
+    <rect x="22.109091" y="60.509094" width="83.781822" height="32.581818" rx="16.290909" fill="#ffffff" />
+    <circle cx="48.87273" cy="74.472733" r="5.2363639" fill="#5746e3" class="bot-eye" />
+    <circle cx="79.127274" cy="74.472733" r="5.2363639" fill="#5746e3" class="bot-eye" />
+    <path d="M 57.018183,83.781821 H 70.98182" stroke="#5746e3" stroke-width="3" stroke-linecap="round" fill="none" />
+
+    <!-- Bottom (output) slot -->
+    <rect x="24.436363" y="97.745461" width="79.127274" height="9.3090916" rx="2.3272729" fill="#5746e3" />
+
+    <!-- Sequential Output Pages (shorter outer page ending at y=133 like icon.svg, cropped from top; inside shapes unscaled) -->
+    <g clip-path="url(#fpp-anim-output-clip)">
+      <!-- Cycle 1: Google Docs (Google_Docs_2020_Logo.svg exact lines at 0.872727 scale) -->
+      <g class="out-doc">
+        <path d="M 36.072728,99.5 H 91.927275 V 122.6 L 81.527275,133 H 41.309092 A 5.236364,5.236364 0 0 1 36.072728,127.76364 Z" fill="#e8f1ff" />
+        <path d="M 81.527275,133 V 122.6 H 91.927275 Z" fill="#a4c8fc" />
+        <g transform="translate(36.072728, 60.5) scale(0.8727273)">
+          <path d="M50,39H14v-5h36V39z M50,46H14v5h36V46z M40,58H14v5h26V58z" fill="#3086f6" />
+        </g>
+      </g>
+
+      <!-- Cycle 2: Google Sheets (Google_Sheets_2020_Logo.svg exact 2x2 table at 0.872727 scale) -->
+      <g class="out-sheet">
+        <path d="M 36.072728,99.5 H 91.927275 V 122.6 L 81.527275,133 H 41.309092 A 5.236364,5.236364 0 0 1 36.072728,127.76364 Z" fill="#e6f6ec" />
+        <path d="M 81.527275,133 V 122.6 H 91.927275 Z" fill="#9fdcb4" />
+        <g transform="translate(36.072728, 60.5) scale(0.8727273)">
+          <path d="M 12,34 V 63 H 52 V 34 Z M 29.5,58 H 17 v -7 h 12.5 z m 0,-12 H 17 V 39 H 29.5 Z M 47,58 H 34.5 V 51 H 47 Z M 47,46 H 34.5 V 39 H 47 Z" fill="#34a853" />
+        </g>
+      </g>
+
+      <!-- Cycle 3: Google Slides (Google_Slides_2020_Logo.svg exact slide frame at 0.872727 scale) -->
+      <g class="out-slide">
+        <path d="M 36.072728,99.5 H 91.927275 V 122.6 L 81.527275,133 H 41.309092 A 5.236364,5.236364 0 0 1 36.072728,127.76364 Z" fill="#fef7dc" />
+        <path d="M 81.527275,133 V 122.6 H 91.927275 Z" fill="#fce081" />
+        <g transform="translate(36.072728, 60.5) scale(0.8727273)">
+          <path d="M12,34.5v28h40v-28H12z M47,57.5H17v-18h30V57.5z" fill="#f8bf08" />
+        </g>
+      </g>
+
+      <!-- Cycle 4: PDF (matched Wikimedia silhouette + fold, inverted light red paper + PDF emblem) -->
+      <g class="out-pdf">
+        <path d="M 36.072728,99.5 H 91.927275 V 122.6 L 81.527275,133 H 41.309092 A 5.236364,5.236364 0 0 1 36.072728,127.76364 Z" fill="#fdecec" />
+        <path d="M 81.527275,133 V 122.6 H 91.927275 Z" fill="#fababa" />
+        <g transform="translate(64, 108.5) scale(2.35) translate(-12.217, -12.037)">
+          <path d="M5.81045 15.0882C5.59205 15.0882 5.40305 15.0084 5.24345 14.8488C5.08665 14.6892 5.00825 14.4974 5.00825 14.2734V9.8844C5.00825 9.638 5.09085 9.4266 5.25605 9.2502C5.42405 9.0738 5.62285 8.9856 5.85245 8.9856H7.29725C7.91045 8.9856 8.39765 9.1634 8.75885 9.519C9.12285 9.8746 9.30485 10.3898 9.30485 11.0646V11.0898C9.30485 11.7814 9.11305 12.3162 8.72945 12.6942C8.34865 13.0722 7.85165 13.2612 7.23845 13.2612H5.91965V11.955H7.04105C7.24265 11.955 7.39945 11.8948 7.51145 11.7744C7.62625 11.6512 7.68365 11.4524 7.68365 11.178V11.115C7.68365 10.8434 7.62485 10.653 7.50725 10.5438C7.39245 10.4346 7.23565 10.38 7.03685 10.38H6.61685V14.2734C6.61685 14.4974 6.53705 14.6892 6.37745 14.8488C6.22065 15.0084 6.03165 15.0882 5.81045 15.0882ZM11.1055 15C10.8647 15 10.6575 14.9132 10.4839 14.7396C10.3103 14.566 10.2235 14.3588 10.2235 14.118V9.8676C10.2235 9.6268 10.3103 9.4196 10.4839 9.246C10.6575 9.0724 10.8647 8.9856 11.1055 8.9856H12.3025C13.1257 8.9856 13.7613 9.2474 14.2093 9.771C14.6601 10.2946 14.8855 11.0226 14.8855 11.955V12.0222C14.8855 12.9238 14.6503 13.6462 14.1799 14.1894C13.7095 14.7298 13.0837 15 12.3025 15H11.1055ZM11.8321 13.551H12.2521C12.5909 13.551 12.8415 13.4292 13.0039 13.1856C13.1691 12.942 13.2517 12.5766 13.2517 12.0894V11.892C13.2517 11.4272 13.1677 11.0702 12.9997 10.821C12.8317 10.5718 12.5839 10.4472 12.2563 10.4472H11.8321V13.551ZM16.6881 15.0882C16.4669 15.0882 16.2765 15.0084 16.1169 14.8488C15.9601 14.6892 15.8817 14.4974 15.8817 14.2734V9.855C15.8817 9.617 15.9657 9.4126 16.1337 9.2418C16.3045 9.071 16.5075 8.9856 16.7427 8.9856H18.6915C18.8931 8.9856 19.0653 9.057 19.2081 9.1998C19.3537 9.3426 19.4265 9.5134 19.4265 9.7122C19.4265 9.911 19.3537 10.0818 19.2081 10.2246C19.0653 10.3674 18.8931 10.4388 18.6915 10.4388H17.4903V14.2734C17.4903 14.4974 17.4105 14.6892 17.2509 14.8488C17.0941 15.0084 16.9065 15.0882 16.6881 15.0882ZM16.8309 12.732V11.4216H18.4101C18.5921 11.4216 18.7475 11.486 18.8763 11.6148C19.0079 11.7436 19.0737 11.8976 19.0737 12.0768C19.0737 12.256 19.0079 12.41 18.8763 12.5388C18.7475 12.6676 18.5921 12.732 18.4101 12.732H16.8309Z" fill="#fc413d" />
+        </g>
+      </g>
+    </g>
+
+    <!-- Straight lip over the page top so it emerges cleanly from the slot -->
+    <rect x="24.436363" y="97.745461" width="79.127274" height="4.6545458" rx="2.3272729" fill="#5746e3" />
+  </g>
+</svg>

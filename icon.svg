@@ -1,0 +1,47 @@
+<svg viewBox="0 0 128 134" width="128" height="134" role="img" aria-label="Form Publisher Plus" xmlns="http://www.w3.org/2000/svg">
+  <!-- Antenna with plus badge -->
+  <path d="m 100.07273,46.545456 6.98182,-18.618182" stroke="#5746e3" stroke-width="3.5" stroke-linecap="round" fill="none" />
+  <circle cx="109.03199" cy="22.528593" r="6.421494" fill="#0f9d58" />
+  <path d="m 109.03199,18.996772 v 7.063642 m -3.53182,-3.531821 h 7.06364" stroke="#ffffff" stroke-width="1.65554" stroke-linecap="round" fill="none" />
+
+  <!-- Side ears -->
+  <rect x="0" y="62.836365" width="16.290909" height="30.254547" rx="8.1454544" fill="#5746e3" fill-opacity="0.82" />
+  <rect x="111.70909" y="62.836365" width="16.290909" height="30.254547" rx="8.1454544" fill="#5746e3" fill-opacity="0.82" />
+
+  <!-- Body -->
+  <rect x="9.3090906" y="44.218182" width="109.38182" height="65.163635" rx="23.272728" fill="#7372fe" fill-opacity="0.72" />
+
+  <!-- Top (input) slot -->
+  <rect x="24.436363" y="40.727276" width="79.127274" height="12.8" rx="2.3272729" fill="#5746e3" />
+
+  <!-- Input: Form document -->
+  <g>
+    <path d="M 36.072728,4.6545456 A 4.6545456,4.6545456 0 0 1 40.727274,0 H 80.290911 L 91.927275,11.636364 V 50.036365 H 36.072728 Z" fill="#eef0ff" />
+    <path d="m 80.290911,0 v 6.9818184 a 4.6545456,4.6545456 0 0 0 4.654546,4.6545456 h 6.981818 z" fill="#b8c0ff" />
+    <rect x="41.890911" y="16.290909" width="6.9818182" height="6.9818182" rx="1.7454545" fill="#7372fe" />
+    <rect x="52.363636" y="18.036364" width="30.254547" height="3.4909091" rx="1.7454545" fill="#b8c0ff" />
+    <rect x="41.890911" y="27.927273" width="6.9818182" height="6.9818182" rx="1.7454545" fill="#7372fe" />
+    <rect x="52.363636" y="29.672728" width="20.945456" height="3.4909091" rx="1.7454545" fill="#b8c0ff" />
+    <rect x="41.890911" y="39.563637" width="6.9818182" height="6.9818182" rx="1.7454545" fill="#7372fe" />
+    <rect x="52.363636" y="41.309093" width="25.6" height="3.4909091" rx="1.7454545" fill="#b8c0ff" />
+  </g>
+
+  <!-- Straight front lip of the input slot -->
+  <rect x="24.436363" y="50.036366" width="79.127274" height="5.818182" fill="#5746e3" />
+
+  <!-- Face screen -->
+  <rect x="22.109091" y="60.509094" width="83.781822" height="32.581818" rx="16.290909" fill="#ffffff" />
+  <circle cx="48.87273" cy="74.472733" r="5.2363639" fill="#5746e3" />
+  <circle cx="79.127274" cy="74.472733" r="5.2363639" fill="#5746e3" />
+  <path d="M 57.018183,83.781821 H 70.98182" stroke="#5746e3" stroke-width="3" stroke-linecap="round" fill="none" />
+
+  <!-- Bottom (output) slot -->
+  <rect x="24.436363" y="97.745461" width="79.127274" height="9.3090916" rx="2.3272729" fill="#5746e3" />
+
+  <!-- Plain white output page with folded corner -->
+  <path d="M 36.072728,99.5 H 91.927275 V 121.36364 L 80.290911,133 H 40.727274 A 4.6545456,4.6545456 0 0 1 36.072728,128.34545 Z" fill="#ffffff" stroke="#d0d5dd" stroke-width="0.9" stroke-linejoin="round" />
+  <path d="M 80.290911,133 V 126.01818 A 4.6545456,4.6545456 0 0 1 84.945457,121.36364 H 91.927275 Z" fill="#e2e8f0" />
+
+  <!-- Straight lip over the page top so it emerges cleanly from the slot -->
+  <rect x="24.436363" y="97.745461" width="79.127274" height="4.6545458" rx="2.3272729" fill="#5746e3" />
+</svg>
